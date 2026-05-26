@@ -1,6 +1,6 @@
 """Minimal sanity checks — run with: python -m pytest  (or python tests/test_model.py)."""
 import numpy as np
-from superposition import ToyModel, make_data_fn, importance_vector, feature_dimensionality
+from superposition import ToyModel, make_data_fn, importance_vector, feature_dimensionality 
 
 
 def test_shapes():
