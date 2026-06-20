@@ -78,7 +78,7 @@ model.fit(data, importance, steps=8000)
 print(feature_dimensionality(model))   # ≈1 ⇒ dedicated dimension, <1 ⇒ shared
 ```
 
-## Layout
+## Layout 
 
 ```
 superposition/
@@ -91,7 +91,7 @@ tests/
   test_model.py        shape, training, and dimensionality checks
 ```
 
-## Method notes
+## Method notes 
 
 - `Dᵢ = ‖Wᵢ‖⁴ / Σⱼ (Wᵢ·Wⱼ)²` is the per-feature *dimensionality*: 1 when a feature owns
   a direction, smaller when it shares. `Σᵢ Dᵢ ≈ m` when the bottleneck is used efficiently.
